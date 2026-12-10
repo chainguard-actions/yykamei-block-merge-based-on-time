@@ -1,0 +1,34 @@
+{
+  "name": "block-merge-based-on-time",
+  "version": "5.0.69",
+  "description": "You can prevent your members from merging pull requests during the specified time.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npm run typecheck && esbuild src/main.ts --bundle --platform=node --format=cjs --target=node24 --outfile=dist/index.js",
+    "fetch-holidays": "node src/fetch-holidays.mts",
+    "check": "biome check .",
+    "check:lockfile": "node scripts/check-lockfile-policy.ts",
+    "fmt": "biome format --write .",
+    "fmt:check": "biome format .",
+    "lint": "biome lint .",
+    "test": "vitest run --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "Yutaka Kamei",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
