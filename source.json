@@ -1,6 +1,16 @@
 {
   "owner": "yykamei",
   "repo": "block-merge-based-on-time",
-  "version": "",
-  "url": "https://github.com/yykamei/block-merge-based-on-time"
+  "version": "v5.0.71",
+  "commit_sha": "0f51ff3c56e9cda985047df73528166e218d358b",
+  "url": "https://github.com/yykamei/block-merge-based-on-time",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/yykamei/block-merge-based-on-time/v5.0.71/sha256-323b72ab015347b8a60a4fe377c2097fc85f35a5bdf61b1b2e656ecec283bdf3.tar.gz",
+    "sha256": "323b72ab015347b8a60a4fe377c2097fc85f35a5bdf61b1b2e656ecec283bdf3",
+    "size_bytes": 323954
+  }
 }
