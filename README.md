@@ -75,6 +75,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v5.0.82 | [`v5.0.82`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/tree/v5.0.82) | [`3e99e91`](https://github.com/yykamei/block-merge-based-on-time/commit/3e99e918ad8aa50b3d20c8ac021826c219fb2aa5) | [`HARDENING.md`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/blob/v5.0.82/HARDENING.md) |
 | v5.0.83 | [`v5.0.83`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/tree/v5.0.83) | [`b1a63a7`](https://github.com/yykamei/block-merge-based-on-time/commit/b1a63a780a61c1f7d16c70807ce008f9d7148827) | [`HARDENING.md`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/blob/v5.0.83/HARDENING.md) |
 | v5.0.84 | [`v5.0.84`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/tree/v5.0.84) | [`72a052d`](https://github.com/yykamei/block-merge-based-on-time/commit/72a052d126f0461e2a8cf9a1b1d3ecf7d4ea550c) | [`HARDENING.md`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/blob/v5.0.84/HARDENING.md) |
+| v5.0.85 | [`v5.0.85`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/tree/v5.0.85) | [`f53b044`](https://github.com/yykamei/block-merge-based-on-time/commit/f53b04412f92cb30b4036320ea19a6c4ec10534a) | [`HARDENING.md`](https://github.com/chainguard-actions/yykamei-block-merge-based-on-time/blob/v5.0.85/HARDENING.md) |
 
 ## Privacy
 
